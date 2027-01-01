@@ -48,6 +48,13 @@ Kecerdasan buatan digunakan secara kolaboratif sebagai *co-pilot* teknis untuk:
 * **Output AI:** Panduan konfigurasi identitas Git (`git config --global`) serta langkah-langkah *add*, *commit*, dan *push* via terminal VS Code.
 * **Modifikasi / Validasi Manual:** Menjalankan perintah terminal menggunakan identitas akun GitHub masing-masing kontributor.
 
+### 6. Pemeriksaan Data dan Perbaikan Aplikasi (2 Januari 2027)
+* **Anggota / Alat:** Kendra / Claude
+* **Tujuan:** Memeriksa kesesuaian repositori dengan panduan, mencocokkan data PUT-026 s.d. PUT-050 dengan PDF, dan melengkapi audit CLI.
+* **Prompt / Topik:** *"Cek apakah hasil kerja sudah sesuai panduan"* dan cara mencatat operasi CLI ke riwayat audit.
+* **Output AI yang digunakan:** Daftar nilai yang tidak cocok beserta nilai dan halaman PDF, baris kode pencatatan audit di `Main.java`, dan kalimat perbaikan README.
+* **Perubahan yang dilakukan:** Memperbaiki vonis, tuntutan, dan berat di CSV serta provenance, menyamarkan nama, dan memasang kode audit.
+* **Cara verifikasi:** Kendra membuka halaman PDF untuk PUT-028 dan PUT-032 s.d. PUT-040, lalu memastikan nilainya sama dengan CSV dan provenance.
 ---
 
 ## Pernyataan Integritas Akademik
