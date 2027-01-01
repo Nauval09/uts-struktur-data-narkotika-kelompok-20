@@ -42,13 +42,13 @@ Alasan pemilihan dijelaskan di [`docs/adr`](docs/adr).
 data/putusan-50.csv            Dataset 50 putusan
 docs/data-provenance.csv       Asal tiap nilai data (extractor, reviewer, halaman sumber)
 docs/adr/                      Architecture Decision Record
-src/main/java/pm/mataram/
+src/main/java/pn/mataram/
   Main.java                    Aplikasi CLI
   MainGUI.java                 Aplikasi GUI (Swing)
   model/Putusan.java           Model data
   service/PutusanService.java  Impor CSV, tambah, hapus, cari, audit
   structure/                   DynamicArray, CustomStack, StrukturData
-src/test/java/pm/mataram/      Unit test (JUnit 5)
+src/test/java/pn/mataram/      Unit test (JUnit 5)
 AI_USAGE.md                    Log penggunaan AI
 CONTRIBUTIONS.md               Kontribusi tiap anggota
 ```
