@@ -941,14 +941,16 @@ public class MainGUI extends JFrame {
         }
 
         long totalVonis = 0, totalDenda = 0;
+        int vonisTercatat = 0;
         double totalBerat = 0;
         for (int i = 0; i < total; i++) {
             totalVonis += list.get(i).getVonisBulan();
+            if (list.get(i).getVonisBulan() > 0) vonisTercatat++;
             totalDenda += list.get(i).getDendaRupiah();
             totalBerat += list.get(i).getBeratBarangBuktiGram();
         }
 
-        double avgVonis = (double) totalVonis / total;
+        double avgVonis = vonisTercatat == 0 ? 0 : (double) totalVonis / vonisTercatat;
         double avgBerat = totalBerat / total;
 
         // Membuat Custom JDialog untuk Statistik Agregasi
