@@ -5,7 +5,7 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 | Nama | NIM | Peran & Kontribusi | Issue / PR |
 |---|---|---|---|
 | Muhammad Nauval Adiaulhaq (`Nauval09`) | 202510370110142 | Ekstraksi data putusan 1-25 ke CSV; pengisian dan review silang `docs/data-provenance.csv`; unit test struktur data; validasi impor; ADR 0001; trace manual | [Daftar PR Nauval](https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pulls?q=is%3Apr+author%3ANauval09) |
-| KENDRA FREDLINO RAHADI (`kendraicikiwir`) | 202510370110114 | Ekstraksi data putusan 26-50 ke CSV; pengisian dan review silang `docs/data-provenance.csv`; model, service, dan struktur data kustom; CLI dan GUI; <TAMBAHKAN setelah selesai: unit test, ADR, dll.> | https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/5#issue-6405912132 |
+| Kendra Fredlino Rahadi (`kendraicikiwir`) | 202510370110114 | Ekstraksi data putusan 26-50 ke CSV; pengisian dan review silang `docs/data-provenance.csv`; model, service, dan struktur data kustom; CLI dan GUI; filter gabungan; riwayat audit; ADR 0002 | [Daftar PR Kendra](https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pulls?q=is%3Apr+author%3Akendraicikiwir) |
 
 ## Rincian per anggota
 
@@ -33,7 +33,7 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 
 **Review diberikan (dengan komentar spesifik):** [#9], [#10], [#12], [#13], [#14], [#30], [#33], [#40]
 
-### <NAMA LENGKAP> (`kendraicikiwir`)
+### Kendra Fredlino Rahadi (`kendraicikiwir`)
 
 **Ekstraksi data**
 - Data putusan 26-50: `data/putusan25-50.csv` (branch `putusan25-50`)
@@ -45,9 +45,27 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 - Perbaikan merge dan pembaruan `Main.java`: `83515a4`
 - GUI (`MainGUI.java`) dan pembaruan kode di `src`: `8941170`
 - `.gitignore` dan pembersihan folder `target`: `7366a4d`
+- Riwayat audit untuk operasi CLI: [#12]
+- Pencegahan CLI berhenti saat input submenu bukan angka: [#30]
+- Distribusi jenis narkotika di agregasi: [#33]
+- Filter gabungan jenis dan rentang vonis: [#40]
 
+**Data dan dokumentasi**
+- Perbaikan provenance dan data: [#9], [#43]
+- Penyamaran nama terdakwa PUT-026 dan PUT-028: [#10]
+- README: [#13]
+- ADR 0002 strategi pencarian dan pengurutan: [#14]
+
+**Pull Request dibuat:** [#3], [#5], [#7], [#8], [#9], [#10], [#12], [#13], [#14], [#30], [#33], [#40], [#43]
+
+**Review diberikan (dengan komentar spesifik):** [#19], [#21], [#22], [#24], [#26], [#28], [#29], [#32], [#35], [#37], [#39], [#42]
+
+[#3]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/3
 [#4]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/4
+[#5]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/5
 [#6]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/6
+[#7]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/7
+[#8]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/8
 [#9]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/9
 [#10]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/10
 [#12]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/12
@@ -67,3 +85,5 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 [#37]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/37
 [#39]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/39
 [#40]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/40
+[#42]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/42
+[#43]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/43
