@@ -70,4 +70,11 @@ class DynamicArrayTest {
         assertEquals("Data1", data.get(0));
         assertEquals("Data11", data.get(10));
     }
+    
+    @Test
+    void setNullDitolak() {
+        DynamicArray<String> data = buatData();
+        assertThrows(IllegalArgumentException.class, () -> data.set(0, null));
+        assertEquals("A", data.get(0));
+    }
 }

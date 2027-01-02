@@ -5,7 +5,7 @@ public class CustomStack<T> {
     private int top;
 
     public CustomStack(int capacity) {
-        this.elements = new Object[capacity];
+        this.elements = new Object[Math.max(1, capacity)];
         this.top = -1;
     }
 

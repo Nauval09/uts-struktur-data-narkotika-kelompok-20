@@ -73,6 +73,7 @@ public static DynamicArray<Putusan> loadData(String filePath) {
     }
 
     public void tambahPutusan(Putusan p) {
+        validasi(p);
         daftarPutusan.add(p);
         riwayatAudit.push("TAMBAH: Menambahkan " + p.getCaseId());
     }

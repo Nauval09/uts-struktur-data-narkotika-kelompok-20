@@ -45,4 +45,11 @@ class CustomStackTest {
         assertEquals("B", stack.pop());
         assertEquals("A", stack.pop());
     }
+    
+    @Test
+    void kapasitasNolTetapBisaPush() {
+        CustomStack<String> stack = new CustomStack<>(0);
+        stack.push("A");
+        assertEquals("A", stack.pop());
+    }
 }
