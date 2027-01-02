@@ -35,29 +35,29 @@ class DynamicArrayTest {
         assertThrows(IndexOutOfBoundsException.class, () -> data.get(3));
     }
 
-        @Test
+    @Test
     void hapusDataTengah() {
         DynamicArray<String> data = buatData();
         data.remove(1);
-        assertEquals(___, data.size());
-        assertEquals("___", data.get(1));
+        assertEquals(2, data.size());
+        assertEquals("C", data.get(1));
     }
 
     @Test
     void hapusDataTerakhir() {
         DynamicArray<String> data = buatData();
         data.remove(2);
-        assertEquals(___, data.size());
-        assertEquals("___", data.get(1));
+        assertEquals(2, data.size());
+        assertEquals("B", data.get(1));
     }
 
     @Test
     void sisipDiTengah() {
         DynamicArray<String> data = buatData();
         data.insert(1, "X");
-        assertEquals(___, data.size());
-        assertEquals("___", data.get(1));
-        assertEquals("___", data.get(2));
+        assertEquals(4, data.size());
+        assertEquals("X", data.get(1));
+        assertEquals("B", data.get(2));
     }
 
     @Test
@@ -66,8 +66,8 @@ class DynamicArrayTest {
         for (int i = 1; i <= 11; i++) {
             data.add("Data" + i);
         }
-        assertEquals(___, data.size());
-        assertEquals("___", data.get(0));
-        assertEquals("___", data.get(10));
+        assertEquals(11, data.size());
+        assertEquals("Data1", data.get(0));
+        assertEquals("Data11", data.get(10));
     }
 }
