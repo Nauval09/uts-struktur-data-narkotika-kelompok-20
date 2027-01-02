@@ -1,5 +1,6 @@
 package pn.mataram.service;
 
+import pn.mataram.model.Putusan;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -43,5 +44,53 @@ class PutusanServiceTest {
     void angkaNegatifDitolak() throws IOException {
         assertEquals(1, jumlahSetelahImpor(baris("PUT-001", "1.5", "48")
                 + baris("PUT-002", "-1", "48") + baris("PUT-003", "1.5", "-5")));
+    }
+    
+    private PutusanService serviceBerisi50() {
+        PutusanService service = new PutusanService();
+        service.imporCsv("data/putusan-50.csv");
+        return service;
+    }
+
+    @Test
+    void cariDataAdaTidakAdaDanBatas() {
+        PutusanService service = serviceBerisi50();
+        assertEquals("PUT-025", service.cariPutusan("PUT-025").getCaseId());
+        assertEquals("PUT-001", service.cariPutusan("PUT-001").getCaseId());
+        assertEquals("PUT-050", service.cariPutusan("PUT-050").getCaseId());
+        assertNull(service.cariPutusan("PUT-999"));
+    }
+
+    @Test
+    void hapusAwalTengahAkhir() {
+        PutusanService service = serviceBerisi50();
+        assertEquals("PUT-001", service.hapusPutusan(0).getCaseId());
+        assertEquals("PUT-026", service.hapusPutusan(24).getCaseId());
+        assertEquals("PUT-050", service.hapusPutusan(47).getCaseId());
+        assertEquals(47, service.getDaftarPutusan().size());
+        assertNull(service.cariPutusan("PUT-026"));
+    }
+
+    @Test
+    void tambahLagiTigaDataYangDihapus() {
+        PutusanService service = serviceBerisi50();
+        Putusan pertama = service.hapusPutusan(0);
+        Putusan kedua = service.hapusPutusan(0);
+        Putusan ketiga = service.hapusPutusan(0);
+        service.tambahPutusan(pertama);
+        service.tambahPutusan(kedua);
+        service.tambahPutusan(ketiga);
+        assertEquals(50, service.getDaftarPutusan().size());
+        assertSame(ketiga, service.getDaftarPutusan().get(49));
+        assertThrows(IllegalArgumentException.class, () -> service.tambahPutusan(pertama));
+    }
+
+    @Test
+    void auditMencatatOperasiTerakhirDiAtas() {
+        PutusanService service = serviceBerisi50();
+        Putusan dihapus = service.hapusPutusan(0);
+        service.tambahPutusan(dihapus);
+        assertEquals("TAMBAH: Menambahkan PUT-001", service.getRiwayatAudit().pop());
+        assertEquals("HAPUS: Menghapus PUT-001 di indeks 0", service.getRiwayatAudit().pop());
     }
 }
