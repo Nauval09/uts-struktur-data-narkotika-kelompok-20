@@ -228,6 +228,7 @@ public class Main {
                             System.out.println("Belum ada data untuk dihitung.");
                         } else {
                             long totalVonisBulan = 0;
+                            int jumlahVonisTercatat = 0;
                             long totalDenda = 0;
                             double totalBeratBB = 0;
                             
@@ -235,15 +236,16 @@ public class Main {
                             for (int i = 0; i < totalPerkara; i++) {
                                 Putusan p = dataset.get(i);
                                 totalVonisBulan += p.getVonisBulan();
+                                if (p.getVonisBulan() > 0) jumlahVonisTercatat++;
                                 totalDenda += p.getDendaRupiah();
                                 totalBeratBB += p.getBeratBarangBuktiGram();
                             }
                             
-                            double rataRataVonis = (double) totalVonisBulan / totalPerkara;
+                            double rataRataVonis = jumlahVonisTercatat == 0 ? 0 : (double) totalVonisBulan / jumlahVonisTercatat;
                             double rataRataBerat = totalBeratBB / totalPerkara;
                             
                             System.out.println("- Total Perkara Terdaftar    : " + totalPerkara + " kasus");
-                            System.out.println("- Rata-rata Vonis Penjara    : " + String.format("%.2f", rataRataVonis) + " bulan");
+                            System.out.println("- Rata-rata Vonis Penjara    : " + String.format("%.2f", rataRataVonis) + " bulan (dari " + jumlahVonisTercatat + " putusan yang vonisnya tertulis)");
                             System.out.println("- Rata-rata Berat Barang Bukti : " + String.format("%.3f", rataRataBerat) + " gram");
                             System.out.println("- Total Akumulasi Denda      : Rp " + String.format("%,d", totalDenda).replace(',', '.'));
                                                   tampilkanDistribusi(dataset);
