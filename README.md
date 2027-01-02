@@ -31,7 +31,7 @@ Alasan pemilihan dijelaskan di [`docs/adr`](docs/adr).
 ## Fitur
 
 - Impor 50 putusan dari CSV ke struktur utama
-- Tampil, cari, filter (jenis narkotika, rentang berat barang bukti, pasal terbukti, rentang vonis), agregasi statistik, dan urut data
+- Tampil, cari, filter (jenis narkotika, rentang berat barang bukti, pasal terbukti, rentang vonis, serta gabungan jenis dan vonis), agregasi statistik, dan urut data
 - Tambah dan hapus putusan, setiap operasi tercatat ke riwayat audit (stack)
 - Ekspor laporan ke file CSV
 - Antarmuka GUI Swing dengan tabel data
@@ -96,7 +96,7 @@ Menu utama:
 ```
 1. Tampilkan Ringkasan Semua Putusan
 2. Cari Putusan (Berdasarkan Case ID / No Perkara)
-3. Filter Data (Jenis Narkotika / Berat / Pasal / Rentang Vonis)
+3. Filter Data (Jenis / Berat / Pasal / Vonis / Gabungan)
 4. Agregasi Data (Statistik Total & Rata-rata)
 5. Urutkan Data Berdasarkan Vonis
 6. Tambah Data Putusan Baru
@@ -118,7 +118,7 @@ Contoh: filter berdasarkan jenis narkotika.
 
 ```
 Pilih menu (1-10): 3
-Pilih sub-menu filter (1-4): 1
+Pilih sub-menu filter (1-5): 1
 Masukkan jenis narkotika (cth: Sabu): sabu
 ```
 
