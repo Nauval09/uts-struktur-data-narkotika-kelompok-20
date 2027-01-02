@@ -47,6 +47,7 @@ public class DynamicArray<T> implements StrukturData<T> {
 
     public void set(int position, T value) {
         if (position < 0 || position >= size) throw new IndexOutOfBoundsException("Indeks di luar batas");
+        if (value == null) throw new IllegalArgumentException("Nilai tidak boleh null");
         data[position] = value;
         validateInvariant();
     }
