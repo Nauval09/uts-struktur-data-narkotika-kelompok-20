@@ -125,7 +125,8 @@ public class Main {
                         System.out.println("2. Berdasarkan Rentang Berat Barang Bukti (gram)");
                         System.out.println("3. Berdasarkan Pasal Terbukti");
                         System.out.println("4. Berdasarkan Rentang Vonis (bulan)");
-                        System.out.print("Pilih sub-menu filter (1-4): ");
+                        System.out.println("5. Gabungan Jenis Narkotika dan Rentang Vonis");
+                        System.out.print("Pilih sub-menu filter (1-5): ");
                         int subFilter = scanner.nextInt();
                         scanner.nextLine(); // Bersihkan newline
 
@@ -192,6 +193,27 @@ public class Main {
                             }
                             System.out.println("Total ditemukan: " + count);
                             service.getRiwayatAudit().push("FILTER vonis " + minVonis + "-" + maxVonis + " bulan: " + count + " data");
+                                               } else if (subFilter == 5) {
+                            System.out.print("Masukkan jenis narkotika (cth: Sabu): ");
+                            String cariJenis = scanner.nextLine().toLowerCase();
+                            System.out.print("Masukkan vonis minimum (bulan): ");
+                            int vonisMin = scanner.nextInt();
+                            System.out.print("Masukkan vonis maksimum (bulan): ");
+                            int vonisMaks = scanner.nextInt();
+                            scanner.nextLine();
+
+                            int count = 0;
+                            for (int i = 0; i < dataset.size(); i++) {
+                                Putusan p = dataset.get(i);
+                                boolean jenisCocok = p.getJenisNarkotika().toLowerCase().contains(cariJenis);
+                                boolean vonisCocok = p.getVonisBulan() >= vonisMin && p.getVonisBulan() <= vonisMaks;
+                                if (jenisCocok && vonisCocok) {
+                                    count++;
+                                    System.out.println(count + ". [" + p.getCaseId() + "] " + p.getNomorPerkara() + " | " + p.getJenisNarkotika() + " | Vonis: " + p.getVonisBulan() + " bln");
+                                }
+                            }
+                            System.out.println("Total ditemukan: " + count);
+                            service.getRiwayatAudit().push("FILTER gabungan '" + cariJenis + "', vonis " + vonisMin + "-" + vonisMaks + " bulan: " + count + " data");
                         } else {
                             System.out.println("Pilihan sub-menu tidak valid.");
                         }
