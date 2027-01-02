@@ -71,6 +71,7 @@ public class Main {
                             if (p.getCaseId().equalsIgnoreCase(keyword) || p.getNomorPerkara().equalsIgnoreCase(keyword)) {
                                 ditemukan = true;
                                 System.out.println("\n[DATA DITEMUKAN dalam " + langkah + " langkah]");
+                                service.getRiwayatAudit().push("CARI: '" + keyword + "' ditemukan (" + langkah + " langkah)");
                                 System.out.println("----------------------------------------");
                                 System.out.println("Case ID         : " + p.getCaseId());
                                 System.out.println("Nomor Perkara   : " + p.getNomorPerkara());
@@ -85,6 +86,7 @@ public class Main {
                         
                         if (!ditemukan) {
                             System.out.println("[INFO] Data dengan kata kunci '" + keyword + "' tidak ditemukan setelah " + langkah + " langkah.");
+                            service.getRiwayatAudit().push("CARI: '" + keyword + "' tidak ditemukan (" + langkah + " langkah)");
                         }
                         break;
                         
@@ -110,6 +112,7 @@ public class Main {
                                 }
                             }
                             System.out.println("Total ditemukan: " + count);
+                            service.getRiwayatAudit().push("FILTER jenis '" + cari + "': " + count + " data");
 
                         } else if (subFilter == 2) {
                             System.out.print("Masukkan berat minimum (gram): ");
@@ -127,6 +130,7 @@ public class Main {
                                 }
                             }
                             System.out.println("Total ditemukan: " + count);
+                            service.getRiwayatAudit().push("FILTER berat " + min + "-" + max + " gram: " + count + " data");
 
                         } else if (subFilter == 3) {
                             System.out.print("Masukkan pasal terbukti (cth: Pasal 114): ");
@@ -140,6 +144,7 @@ public class Main {
                                 }
                             }
                             System.out.println("Total ditemukan: " + count);
+                            service.getRiwayatAudit().push("FILTER pasal '" + cariPasal + "': " + count + " data");
 
                         } else if (subFilter == 4) {
                             System.out.print("Masukkan vonis minimum (bulan): ");
@@ -157,6 +162,7 @@ public class Main {
                                 }
                             }
                             System.out.println("Total ditemukan: " + count);
+                            service.getRiwayatAudit().push("FILTER vonis " + minVonis + "-" + maxVonis + " bulan: " + count + " data");
                         } else {
                             System.out.println("Pilihan sub-menu tidak valid.");
                         }
@@ -226,6 +232,8 @@ public class Main {
                         }
 
                         System.out.println("\n[BERHASIL] Data berhasil diurutkan! Menampilkan seluruh data (" + n + " putusan):");
+                        String arah = (subUrut == 1) ? "terpendek ke terlama" : "terlama ke terpendek";
+                        service.getRiwayatAudit().push("URUT vonis " + arah + ": " + n + " data");
                         for (int i = 0; i < n; i++) {
                             Putusan p = dataset.get(i);
                             System.out.println((i + 1) + ". [" + p.getCaseId() + "] " + p.getNomorPerkara() + 
@@ -376,6 +384,7 @@ public class Main {
                             }
 
                             System.out.println("[BERHASIL] Laporan berhasil diekspor ke '" + filePath + "' (" + totalEkspor + " baris data).");
+                            service.getRiwayatAudit().push("EKSPOR: " + totalEkspor + " data ke " + filePath);
 
                             // Opsional: Catat juga ke riwayat audit stack jika service Anda mendukungnya
                             // (Misalnya melalui method pencatatan audit di service)
