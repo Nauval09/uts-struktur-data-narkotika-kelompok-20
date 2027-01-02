@@ -36,7 +36,8 @@ public class Main {
             if (scanner.hasNextInt()) {
                 pilihan = scanner.nextInt();
                 scanner.nextLine(); // Membersihkan newline
-
+                
+                try {
                 switch (pilihan) {
                     case 1:
                         System.out.println("\n--- [FITUR TAMPIL] DAFTAR SEMUA PUTUSAN ---");
@@ -400,6 +401,10 @@ public class Main {
                         
                     default:
                         System.out.println("Pilihan tidak valid. Silakan masukkan angka 1 sampai 10.");
+                }
+                        } catch (java.util.InputMismatchException e) {
+                    System.out.println("Input tidak valid! Harap masukkan angka.");
+                    scanner.nextLine(); // Buang input yang salah
                 }
             } else {
                 System.out.println("Input tidak valid! Harap masukkan angka.");
