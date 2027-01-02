@@ -70,6 +70,14 @@ Kecerdasan buatan digunakan secara kolaboratif sebagai *co-pilot* teknis untuk:
 * **Perubahan yang dilakukan:** Memperbaiki tuntutan dan vonis enam putusan beserta provenance, menyamarkan PUT-017, serta memasang test dan validasi impor (PR #19, #21, #22, #24, #26, #28).
 * **Cara verifikasi:** Nauval mencocokkan enam putusan tersebut dengan halaman PDF dan menjalankan `mvn test`.
 
+### 8. Trace, Unit Test Service, dan Halaman Sumber (2 Januari 2027)
+* **Anggota / Alat:** Nauval / Claude
+* **Tujuan:** Membuat trace manual, menambah test untuk `PutusanService`, memperbaiki temuan review, dan membetulkan provenance PUT-001 s.d. PUT-025.
+* **Prompt / Topik:** Cara menelusuri `remove` dan `insert` di `DynamicArray`, membuat test tambah, hapus, dan cari, serta mencari halaman sumber vonis, denda, dan pasal di PDF.
+* **Output yang digunakan:** Teks trace, kode test, kode perbaikan `CustomStack` dan `validasi`, daftar halaman sumber, file provenance yang sudah dibetulkan, serta perapian kalimat review dan CONTRIBUTIONS.
+* **Perubahan yang dilakukan:** PR #32, #35, #37, #39, #42, #44, #49, dan #51. Vonis PUT-018 dan PUT-019 diubah menjadi 0 karena tidak tertulis di PDF.
+* **Cara verifikasi:** Nauval menjalankan `mvn test` (20 test lulus) dan membuka PDF 356 dan 324 hal. 29 untuk memastikan lama pidananya kosong.
+
 ---
 
 ## Pernyataan Integritas Akademik
