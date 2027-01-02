@@ -5,6 +5,7 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 | Nama | NIM | Peran & Kontribusi | Issue / PR |
 |---|---|---|---|
 | Muhammad Nauval Adiaulhaq (`Nauval09`) | 202510370110142 | Ekstraksi data putusan 1-25 ke CSV; pengisian dan review silang `docs/data-provenance.csv`; unit test struktur data; validasi impor; ADR 0001; trace manual | [Daftar PR Nauval](https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pulls?q=is%3Apr+author%3ANauval09) |
+| KENDRA FREDLINO RAHADI (`kendraicikiwir`) | 202510370110114 | Ekstraksi data putusan 26-50 ke CSV; pengisian dan review silang `docs/data-provenance.csv`; model, service, dan struktur data kustom; CLI dan GUI; <TAMBAHKAN setelah selesai: unit test, ADR, dll.> | https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/5#issue-6405912132 |
 
 ## Rincian per anggota
 
@@ -18,19 +19,19 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 - Pengisian dan pembaruan `docs/data-provenance.csv`, misalnya commit `f463fd1`
 
 **Implementasi / Pengujian / Dokumentasi**
-- Perbaikan tuntutan dan vonis PUT-011 sampai PUT-025: #19
-- Unit test `DynamicArray` dan `CustomStack`: #21, #24
-- ADR 0001 pemilihan struktur data: #22
-- Validasi data ganda dan angka negatif saat impor: #26
-- Penyamaran nama terdakwa PUT-017: #28
-- Log penggunaan AI bagian Nauval: #29
-- Perbaikan temuan review struktur data dan validasi: #32
-- Jenis narkotika PUT-025 dan halaman provenance: #35, #37
-- Trace manual `DynamicArray`: #39
+- Perbaikan tuntutan dan vonis PUT-011 sampai PUT-025: [#19]
+- Unit test `DynamicArray` dan `CustomStack`: [#21], [#24]
+- ADR 0001 pemilihan struktur data: [#22]
+- Validasi data ganda dan angka negatif saat impor: [#26]
+- Penyamaran nama terdakwa PUT-017: [#28]
+- Log penggunaan AI bagian Nauval: [#29]
+- Perbaikan temuan review struktur data dan validasi: [#32]
+- Jenis narkotika PUT-025 dan halaman provenance: [#35], [#37]
+- Trace manual `DynamicArray`: [#39]
 
-**Pull Request dibuat:** #4, #6, #19, #21, #22, #24, #26, #28, #29, #32, #35, #37, #39
+**Pull Request dibuat:** [#4], [#6], [#19], [#21], [#22], [#24], [#26], [#28], [#29], [#32], [#35], [#37], [#39]
 
-**Review diberikan (dengan komentar spesifik):** #9, #10, #12, #13, #14, #30, #33, #40
+**Review diberikan (dengan komentar spesifik):** [#9], [#10], [#12], [#13], [#14], [#30], [#33], [#40]
 
 ### <NAMA LENGKAP> (`kendraicikiwir`)
 
@@ -45,4 +46,24 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 - GUI (`MainGUI.java`) dan pembaruan kode di `src`: `8941170`
 - `.gitignore` dan pembersihan folder `target`: `7366a4d`
 
-
+[#4]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/4
+[#6]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/6
+[#9]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/9
+[#10]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/10
+[#12]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/12
+[#13]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/13
+[#14]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/14
+[#19]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/19
+[#21]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/21
+[#22]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/22
+[#24]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/24
+[#26]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/26
+[#28]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/28
+[#29]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/29
+[#30]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/30
+[#32]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/32
+[#33]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/33
+[#35]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/35
+[#37]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/37
+[#39]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/39
+[#40]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/40
