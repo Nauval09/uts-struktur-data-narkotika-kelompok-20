@@ -20,7 +20,7 @@ Mata kuliah Struktur Data, UMM, Semester Ganjil 2026/2027.
 | **Struktur utama**: Dynamic Array | `DynamicArray<T>` | Menyimpan seluruh data putusan. Kapasitas awal 10 dan digandakan saat penuh. |
 | **Struktur sekunder**: Stack | `CustomStack<T>` | Menyimpan riwayat audit operasi (tambah, hapus, dan lainnya) dengan urutan terbaru di atas. |
 
-Keduanya mengikuti kontrak antarmuka `StrukturData<T>` (`add`, `get`, `remove`, `size`, `isEmpty`, `contains`, `clear`). Setiap operasi memvalidasi invarian struktur (`validateInvariant()`).
+`DynamicArray<T>` mengikuti kontrak antarmuka `StrukturData<T>` (`add`, `get`, `remove`, `size`, `isEmpty`, `contains`, `clear`). `CustomStack<T>` memakai operasi khas stack (`push`, `pop`, `peek`) karena hanya puncaknya yang boleh diakses. Setiap operasi yang mengubah isi struktur diperiksa dengan `validateInvariant()`.
 
 Alasan pemilihan dijelaskan di [`docs/adr`](docs/adr).
 
@@ -42,13 +42,13 @@ Alasan pemilihan dijelaskan di [`docs/adr`](docs/adr).
 data/putusan-50.csv            Dataset 50 putusan
 docs/data-provenance.csv       Asal tiap nilai data (extractor, reviewer, halaman sumber)
 docs/adr/                      Architecture Decision Record
-src/main/java/pm/mataram/
+src/main/java/pn/mataram/
   Main.java                    Aplikasi CLI
   MainGUI.java                 Aplikasi GUI (Swing)
   model/Putusan.java           Model data
   service/PutusanService.java  Impor CSV, tambah, hapus, cari, audit
   structure/                   DynamicArray, CustomStack, StrukturData
-src/test/java/pm/mataram/      Unit test (JUnit 5)
+src/test/java/pn/mataram/      Unit test (JUnit 5)
 AI_USAGE.md                    Log penggunaan AI
 CONTRIBUTIONS.md               Kontribusi tiap anggota
 ```
@@ -83,10 +83,10 @@ Jalankan dari **root repositori**, karena aplikasi membaca `data/putusan-50.csv`
 
 ```bash
 # CLI
-java -cp target/classes pm.mataram.Main
+java -cp target/classes pn.mataram.Main
 
 # GUI
-java -cp target/classes pm.mataram.MainGUI
+java -cp target/classes pn.mataram.MainGUI
 ```
 
 ## Contoh Penggunaan (CLI)
