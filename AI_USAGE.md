@@ -19,30 +19,35 @@ Kecerdasan buatan digunakan secara kolaboratif sebagai *co-pilot* teknis untuk:
 ## Log Interaksi & Riwayat Penggunaan
 
 ### 1. Tahap Inisialisasi & Pengumpulan Dataset (12 November 2026)
+* **Anggota / Alat:** Kendra dan Nauval / Gemini dan Claude
 * **Aktivitas:** Diskusi mengenai perencanaan proyek, validasi jumlah data (50 putusan narkotika), dan panduan pencarian serta pengunduhan dokumen dari Direktori Putusan MA (fokus PN Mataram).
 * **Prompt / Topik:** *"Apakah butuh 50 putusan?", "Cara mencari putusan PN Mataram narkotika", dan pengecekan format dakwaan UU 35/2009.*
 * **Output AI:** Panduan langkah demi langkah penyaringan data, tips penamaan file, serta penjelasan mengenai pentingnya memastikan nomor perkara unik dan menghindari kasus psikotropika di luar fokus utama.
 * **Modifikasi / Validasi Manual:** Mengunduh 50 dokumen PDF putusan secara mandiri dan membaginya antar anggota kelompok.
 
 ### 2. Pengolahan Data & Penyusunan Provenance (12 – 15 November 2026)
+* **Anggota / Alat:** Kendra dan Nauval / Gemini dan Claude
 * **Aktivitas:** Ekstraksi data putusan PDF ke dalam format CSV (`data/putusan-50.csv`) dan penyusunan catatan sumber data (`docs/data-provenance.csv`).
 * **Prompt / Topik:** Meminta bantuan AI untuk menyusun format kode unik (`PUT-001`, `TRD-001`), konversi satuan hukuman, serta memvalidasi data CSV dari PUT-025 hingga PUT-050.
 * **Output AI:** Pembuatan draf baris CSV, tabel halaman sumber, kode skrip Python (`make_provenance.py`), serta identifikasi temuan validasi data.
 * **Modifikasi / Validasi Manual:** Memeriksa ulang keakuratan isi CSV terhadap dokumen putusan asli, memperbarui file `data-provenance.csv` di GitHub, dan memastikan format kolom sesuai spesifikasi tugas.
 
 ### 3. Perancangan Struktur Proyek & Konfigurasi Maven (13 November 2026)
+* **Anggota / Alat:** Kendra dan Nauval / Gemini dan Claude
 * **Prompt ke AI:** 
   > *"Buat struktur direktori untuk UTS struktur data kelompok 20 dengan package `pm.mataram`, lengkap dengan `pom.xml` yang menggunakan JUnit 5 dan folder dokumentasi ADR."*
 * **Output AI:** Menghasilkan rancangan direktori berstandar Maven (`src/main/java/pm/mataram`, `src/test/java/pm/mataram`, `data/`, `docs/adr/`, dll.) beserta draf `pom.xml` (Java 17 & JUnit 5).
 * **Modifikasi / Validasi Manual:** Menyesuaikan versi kompiler di `pom.xml` agar selaras dengan perangkat lokal masing-masing anggota kelompok.
 
 ### 4. Penyusunan Dokumentasi ADR (Architecture Decision Record) (14 November 2026)
+* **Anggota / Alat:** Kendra dan Nauval / Gemini dan Claude
 * **Prompt ke AI:** 
   > *"Tolong buatkan draf ADR 001 mengenai pemilihan struktur data karena tugas tidak boleh menggunakan Collection Framework bawaan Java."*
 * **Output AI:** Membuat draf `001-pemilihan-struktur-data.md` yang membandingkan *Custom Dynamic Array* dan *Custom Linked List* beserta analisis kompleksitas waktunya.
 * **Modifikasi / Validasi Manual:** Menyelaraskan isi keputusan dengan kesepakatan kelompok untuk menggunakan *Custom Dynamic Array* yang membungkus tipe objek `Putusan`.
 
 ### 5. Pengelolaan Git, GitHub & Troubleshooting Terminal (12 – November 2026)
+* **Anggota / Alat:** Kendra dan Nauval / Gemini dan Claude
 * **Aktivitas:** Mengatasi kendala koneksi repositori, pembuatan *branch*, serta error saat melakukan *commit*.
 * **Prompt / Topik:** *"Kenapa tidak bisa commit? Muncul pesan error 'Make sure you configure your user.name and user.email in git'."*
 * **Output AI:** Panduan konfigurasi identitas Git (`git config --global`) serta langkah-langkah *add*, *commit*, dan *push* via terminal VS Code.
@@ -55,6 +60,16 @@ Kecerdasan buatan digunakan secara kolaboratif sebagai *co-pilot* teknis untuk:
 * **Output AI yang digunakan:** Daftar nilai yang tidak cocok beserta nilai dan halaman PDF, baris kode pencatatan audit di `Main.java`, dan kalimat perbaikan README.
 * **Perubahan yang dilakukan:** Memperbaiki vonis, tuntutan, dan berat di CSV serta provenance, menyamarkan nama, dan memasang kode audit.
 * **Cara verifikasi:** Kendra membuka halaman PDF untuk PUT-028 dan PUT-032 s.d. PUT-040, lalu memastikan nilainya sama dengan CSV dan provenance.
+
+
+### 7. Perbaikan Data, ADR, dan Pengujian (2 Januari 2027)
+* **Anggota / Alat:** Nauval / Claude
+* **Tujuan:** Mencocokkan data PUT-001 s.d. PUT-025 dengan PDF, melengkapi ADR 0001, serta membuat unit test dan validasi impor.
+* **Prompt / Topik:** Cara mencocokkan data putusan dengan PDF, membuat unit test untuk struktur data, dan menolak data yang salah saat impor CSV.
+* **Output yang digunakan:** Daftar nilai yang tidak cocok beserta halaman PDF, teks ADR 0001, kode `DynamicArrayTest`, `CustomStackTest`, `PutusanServiceTest`, method `validasi`, dan perapian kalimat review.
+* **Perubahan yang dilakukan:** Memperbaiki tuntutan dan vonis enam putusan beserta provenance, menyamarkan PUT-017, serta memasang test dan validasi impor (PR #19, #21, #22, #24, #26, #28).
+* **Cara verifikasi:** Nauval mencocokkan enam putusan tersebut dengan halaman PDF dan menjalankan `mvn test`.
+
 ---
 
 ## Pernyataan Integritas Akademik
