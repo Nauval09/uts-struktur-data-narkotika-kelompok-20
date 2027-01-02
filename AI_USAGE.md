@@ -78,6 +78,14 @@ Kecerdasan buatan digunakan secara kolaboratif sebagai *co-pilot* teknis untuk:
 * **Perubahan yang dilakukan:** PR #32, #35, #37, #39, #42, #44, #49, dan #51. Vonis PUT-018 dan PUT-019 diubah menjadi 0 karena tidak tertulis di PDF.
 * **Cara verifikasi:** Nauval menjalankan `mvn test` (20 test lulus) dan membuka PDF 356 dan 324 hal. 29 untuk memastikan lama pidananya kosong.
 
+### 9. Filter, Agregasi, Data, dan Dokumentasi (2 Januari 2027)
+* **Anggota / Alat:** Kendra / Claude
+* **Tujuan:** Melengkapi fitur CLI dan GUI, membetulkan data PUT-026 s.d. PUT-050, serta melengkapi dokumentasi.
+* **Prompt / Topik:** Cara membuat filter gabungan, menangani input menu yang salah, menghitung distribusi jenis dan rata-rata vonis, mencocokkan pasal dan berat dengan PDF, serta menyusun ADR 0002.
+* **Output yang digunakan:** Kode di `Main.java` dan `MainGUI.java`, daftar nilai yang tidak cocok beserta halaman PDF, teks ADR 0002, README, CONTRIBUTIONS, kalimat review, dan gambar di `docs/demo` yang dibuat dari output program.
+* **Perubahan yang dilakukan:** PR #14, #30, #33, #40, #43, #45, #46, #47, #48, #50, #52, dan #53. Rata-rata vonis hanya menghitung putusan yang vonisnya tertulis.
+* **Cara verifikasi:** Kendra menjalankan `mvn test` (20 test lulus), mencoba menu 3, 4, dan 5 di CLI, serta membuka PDF 181 hal. 3 dan PDF 220 hal. 6 untuk mencocokkan berat.
+
 ---
 
 ## Pernyataan Integritas Akademik
