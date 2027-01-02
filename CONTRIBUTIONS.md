@@ -53,17 +53,20 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 - Pencegahan CLI berhenti saat input submenu bukan angka: [#30]
 - Distribusi jenis narkotika di agregasi: [#33]
 - Filter gabungan jenis dan rentang vonis: [#40]
+- Validasi pilihan di menu urut: [#46]
+- Rata-rata vonis tidak menghitung data vonis yang kosong: [#52], [#53]
 
 **Data dan dokumentasi**
-- Perbaikan provenance dan data: [#9], [#43]
+- Perbaikan provenance dan data: [#9], [#43], [#50], [#56], [#58]
 - Penyamaran nama terdakwa PUT-026 dan PUT-028: [#10]
-- README: [#13]
+- README: [#13], [#47]
 - ADR 0002 strategi pencarian dan pengurutan: [#14]
+- Bukti demo program: [#48]
+- Log penggunaan AI bagian Kendra: [#55]
 
-**Pull Request dibuat:** [#3], [#5], [#7], [#8], [#9], [#10], [#12], [#13], [#14], [#30], [#33], [#40], [#43]
+**Pull Request dibuat:** [#3], [#5], [#7], [#8], [#9], [#10], [#12], [#13], [#14], [#30], [#33], [#40], [#43], [#45], [#46], [#47], [#48], [#50], [#52], [#53], [#55], [#56], [#58]
 
-**Review diberikan (dengan komentar spesifik):** [#19], [#21], [#22], [#24], [#26], [#28], [#29], [#32], [#35], [#37], [#39], [#42]
-
+**Review diberikan (dengan komentar spesifik):** [#19], [#21], [#22], [#24], [#26], [#28], [#29], [#32], [#35], [#37], [#39], [#42], [#44], [#49], [#51], [#54], [#57], [#59]
 [#3]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/3
 [#4]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/4
 [#5]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/5
@@ -106,3 +109,4 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 [#56]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/56
 [#57]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/57
 [#58]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/58
+[#59]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/59
