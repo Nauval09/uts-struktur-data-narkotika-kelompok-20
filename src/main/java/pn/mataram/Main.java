@@ -7,6 +7,34 @@ import pn.mataram.service.PutusanService;
 import pn.mataram.structure.DynamicArray;
 
 public class Main {
+        private static String samakanJenis(String jenis) {
+        String kecil = jenis.trim().toLowerCase();
+        if (kecil.contains("metamfetamin") || kecil.contains("sabu")) return "Metamfetamin / Sabu";
+        return jenis.trim();
+    }
+
+    private static void tampilkanDistribusi(DynamicArray<Putusan> dataset) {
+        DynamicArray<String> daftarJenis = new DynamicArray<>();
+        DynamicArray<Integer> jumlah = new DynamicArray<>();
+        for (int i = 0; i < dataset.size(); i++) {
+            String[] jenisPerkara = dataset.get(i).getJenisNarkotika().split(";");
+            for (String j : jenisPerkara) {
+                String jenis = samakanJenis(j);
+                int posisi = daftarJenis.search(jenis);
+                if (posisi == -1) {
+                    daftarJenis.add(jenis);
+                    jumlah.add(1);
+                } else {
+                    jumlah.set(posisi, jumlah.get(posisi) + 1);
+                }
+            }
+        }
+        System.out.println("- Distribusi Jenis Narkotika :");
+        for (int i = 0; i < daftarJenis.size(); i++) {
+            System.out.println("  " + daftarJenis.get(i) + ": " + jumlah.get(i) + " perkara");
+        }
+    }
+
     public static void main(String[] args) {
         System.out.println("=== APLIKASI MANAJEMEN PUTUSAN NARKOTIKA PN MATARAM ===");
         System.out.println("Sistem Struktur Data UMM - Semester Ganjil 2026/2027\n");
@@ -196,6 +224,7 @@ public class Main {
                             System.out.println("- Rata-rata Vonis Penjara    : " + String.format("%.2f", rataRataVonis) + " bulan");
                             System.out.println("- Rata-rata Berat Barang Bukti : " + String.format("%.3f", rataRataBerat) + " gram");
                             System.out.println("- Total Akumulasi Denda      : Rp " + String.format("%,d", totalDenda).replace(',', '.'));
+                                                  tampilkanDistribusi(dataset);
                         }
                         break;
 
