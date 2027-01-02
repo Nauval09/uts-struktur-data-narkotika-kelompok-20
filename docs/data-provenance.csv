@@ -164,7 +164,7 @@ PUT-028,jenis_narkotika,Metamfetamina / Sabu,putusan_181_pid.sus_2026_pn_mtr.pdf
 PUT-028,berat_barang_bukti_gram,300,putusan_181_pid.sus_2026_pn_mtr.pdf,5,Kendra,Nauval,pending
 PUT-028,pasal_terbukti,"Pasal 114 ayat (2) jo Pasal 132 ayat (1) UU RI No. 35 Tahun 2009 jo UU RI No. 1 Tahun 2026 (berdasarkan tuntutan; halaman amar putusan akhir terpotong di PDF)",putusan_181_pid.sus_2026_pn_mtr.pdf,2,Kendra,Nauval,pending
 PUT-028,tuntutan_bulan,72,putusan_181_pid.sus_2026_pn_mtr.pdf,2,Kendra,Nauval,pending
-PUT-028,vonis_bulan,72,putusan_181_pid.sus_2026_pn_mtr.pdf,,Kendra,Nauval,pending
+PUT-028,vonis_bulan,72,putusan_181_pid.sus_2026_pn_mtr.pdf,56,Kendra,Nauval,pending
 PUT-028,denda_rupiah,200000000,putusan_181_pid.sus_2026_pn_mtr.pdf,2,Kendra,Nauval,pending
 PUT-029,jenis_narkotika,Metamfetamina / Sabu,putusan_422_pid.sus_2026_pn_mtr.pdf,2,Kendra,Nauval,pending
 PUT-029,berat_barang_bukti_gram,0.455,putusan_422_pid.sus_2026_pn_mtr.pdf,6,Kendra,Nauval,pending
@@ -235,7 +235,7 @@ PUT-039,denda_rupiah,200000000,putusan_382_pid.sus_2026_pn_mtr.pdf,21,Kendra,Nau
 PUT-040,jenis_narkotika,Metamfetamina / Sabu,putusan_326_pid.sus_2026_pn_mtr.pdf,3,Kendra,Nauval,pending
 PUT-040,berat_barang_bukti_gram,40.468,putusan_326_pid.sus_2026_pn_mtr.pdf,7,Kendra,Nauval,pending
 PUT-040,pasal_terbukti,"Pasal 114 Ayat (2) Jo Pasal 132 Ayat (1) Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika Jo Undang-Undang Nomor 1 Tahun 2026 tentang Penyesuaian Pidana (dakwaan kesatu)",putusan_326_pid.sus_2026_pn_mtr.pdf,35,Kendra,Nauval,pending
-PUT-040,tuntutan_bulan,48,putusan_326_pid.sus_2026_pn_mtr.pdf,2,Kendra,Nauval,pending
+PUT-040,tuntutan_bulan,60,putusan_326_pid.sus_2026_pn_mtr.pdf,2,Kendra,Nauval,pending
 PUT-040,vonis_bulan,48,putusan_326_pid.sus_2026_pn_mtr.pdf,35,Kendra,Nauval,pending
 PUT-040,denda_rupiah,1000000000,putusan_326_pid.sus_2026_pn_mtr.pdf,35,Kendra,Nauval,pending
 PUT-041,jenis_narkotika,Metamfetamina / Sabu,putusan_373_pid.sus_2026_pn_mtr.pdf,3,Kendra,Nauval,pending
