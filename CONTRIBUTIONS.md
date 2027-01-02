@@ -67,6 +67,7 @@ Kelompok 20. Bukti diambil dari riwayat git, Issue, Pull Request, dan review di 
 **Pull Request dibuat:** [#3], [#5], [#7], [#8], [#9], [#10], [#12], [#13], [#14], [#30], [#33], [#40], [#43], [#45], [#46], [#47], [#48], [#50], [#52], [#53], [#55], [#56], [#58]
 
 **Review diberikan (dengan komentar spesifik):** [#19], [#21], [#22], [#24], [#26], [#28], [#29], [#32], [#35], [#37], [#39], [#42], [#44], [#49], [#51], [#54], [#57], [#59]
+
 [#3]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/3
 [#4]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/4
 [#5]: https://github.com/Nauval09/uts-struktur-data-narkotika-kelompok-20/pull/5
