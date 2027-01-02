@@ -51,7 +51,7 @@ public class Main {
             System.out.println("\n================ MENU UTAMA ================");
             System.out.println("1. Tampilkan Ringkasan Semua Putusan");
             System.out.println("2. Cari Putusan (Berdasarkan Case ID / No Perkara)");
-            System.out.println("3. Filter Data (Jenis Narkotika / Rentang Vonis)");
+            System.out.println("3. Filter Data (Jenis / Berat / Pasal / Vonis / Gabungan)");
             System.out.println("4. Agregasi Data (Statistik Total & Rata-rata)");
             System.out.println("5. Urutkan Data Berdasarkan Vonis");
             System.out.println("6. Tambah Data Putusan Baru");
@@ -258,6 +258,10 @@ public class Main {
                         System.out.print("Pilih metode pengurutan (1-2): ");
                         int subUrut = scanner.nextInt();
                         scanner.nextLine(); // Bersihkan newline
+                            if (subUrut != 1 && subUrut != 2) {
+                            System.out.println("Pilihan tidak valid. Masukkan 1 atau 2.");
+                            break;
+                        }
 
                         int n = dataset.size();
                         if (n <= 1) {
