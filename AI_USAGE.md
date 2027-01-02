@@ -86,6 +86,14 @@ Kecerdasan buatan digunakan secara kolaboratif sebagai *co-pilot* teknis untuk:
 * **Perubahan yang dilakukan:** PR #14, #30, #33, #40, #43, #45, #46, #47, #48, #50, #52, dan #53. Rata-rata vonis hanya menghitung putusan yang vonisnya tertulis.
 * **Cara verifikasi:** Kendra menjalankan `mvn test` (20 test lulus), mencoba menu 3, 4, dan 5 di CLI, serta membuka PDF 181 hal. 3 dan PDF 220 hal. 6 untuk mencocokkan berat.
 
+### 10. Halaman Sumber dan Verifikasi Vonis serta Berat (2 Januari 2027)
+* **Anggota / Alat:** Kendra dan Nauval / Claude
+* **Tujuan:** Membetulkan halaman sumber berat dan jenis narkotika, serta memverifikasi vonis dan berat 50 putusan.
+* **Prompt / Topik:** Cara mencari halaman sumber di PDF dan mempercepat pencocokan vonis dan berat dengan PDF.
+* **Output yang digunakan:** Daftar halaman sumber, halaman berisi potongan PDF untuk pencocokan, file provenance yang sudah diperbarui, serta kalimat PR, review, dan CONTRIBUTIONS.
+* **Perubahan yang dilakukan:** PR #56, #57, #58, #59, #60, #62, dan #63. Berat PUT-026 diubah dari 3.215 menjadi 2.070 gram.
+* **Cara verifikasi:** Kendra mencocokkan vonis dan berat PUT-001 s.d. PUT-025, dan Nauval PUT-026 s.d. PUT-050, dengan potongan halaman PDF. Kolom lain masih berstatus `pending`.
+
 ---
 
 ## Pernyataan Integritas Akademik
