@@ -41,6 +41,7 @@ public static DynamicArray<Putusan> loadData(String filePath) {
                         Integer.parseInt(col[9]), Integer.parseInt(col[10]),
                         Long.parseLong(col[11]), col[12], col[13], col[14], col[15]
                     );
+                    validasi(p);
                     daftarPutusan.add(p);
                 } catch (Exception e) {
                     System.err.println("[PERINGATAN] Baris " + lineNum + " ditolak (" + e.getMessage() + ")");
@@ -49,6 +50,18 @@ public static DynamicArray<Putusan> loadData(String filePath) {
             riwayatAudit.push("IMPOR CSV: Total berhasil dimuat = " + daftarPutusan.size());
         } catch (IOException e) {
             System.err.println("Gagal membaca file: " + e.getMessage());
+        }
+    }
+
+        private void validasi(Putusan p) {
+        for (int i = 0; i < daftarPutusan.size(); i++) {
+            if (daftarPutusan.get(i).getCaseId().equalsIgnoreCase(p.getCaseId())) {
+                throw new IllegalArgumentException("caseId ganda: " + p.getCaseId());
+            }
+        }
+        if (p.getBeratBarangBuktiGram() < 0 || p.getTuntutanBulan() < 0
+                || p.getVonisBulan() < 0 || p.getDendaRupiah() < 0) {
+            throw new IllegalArgumentException("angka tidak boleh negatif");
         }
     }
 
